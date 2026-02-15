@@ -1,8 +1,6 @@
 # Home Security Monitoring Lab 
 
-x-special/nautilus-clipboard
-copy
-file:///tmp/VMwareDnD/8ZZAGZ/Screenshot 2026-02-15 111106.png
+<img width="923" height="514" alt="Screenshot 2026-02-15 111106" src="https://github.com/user-attachments/assets/b7e77d27-3456-4497-8b73-e9793f45c545" />
 
 ## Project Overview
 
@@ -102,11 +100,11 @@ The lab implements a centralized logging architecture.
 ### Log Flow
 
 Suricata Alerts → eve.json
-↓
+→
 Filebeat (Raspberry Pi)
-↓
+→
 Elasticsearch (Ubuntu Server)
-↓
+→
 Kibana Dashboards
 
 ---
