@@ -1,6 +1,6 @@
 # Home Security Monitoring Lab 
 
-<img width="923" height="514" alt="Screenshot 2026-02-15 111106" src="https://github.com/user-attachments/assets/b7e77d27-3456-4497-8b73-e9793f45c545" />
+<img width="905" height="513" alt="Screenshot 2026-02-15 111106" src="https://github.com/user-attachments/assets/966ca9ab-acb4-434c-a482-87d2efe27b3a" />
 
 ## Project Overview
 
